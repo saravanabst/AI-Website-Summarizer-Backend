@@ -23,7 +23,7 @@ app.add_exception_handler(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://saravanabst-ai-website-summarizer.hf.space"
+    "https://saravanabst-ai-website-summarizer.static.hf.space"
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
